@@ -1,0 +1,20 @@
+{
+    "name": "nuovecode/sylius-goal-product-plugin",
+    "description": "Sylius plugin for goal-based products with milestone payments",
+    "type": "sylius-plugin",
+    "license": "MIT",
+    "require": {
+        "php": "^8.1",
+        "sylius/sylius": "^1.12 || ^2.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Nuovecode\\SyliusGoalProductPlugin\\": "src/"
+        }
+    },
+    "extra": {
+        "branch-alias": {
+            "dev-main": "1.0-dev"
+        }
+    }
+}
