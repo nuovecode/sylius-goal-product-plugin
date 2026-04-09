@@ -1,0 +1,2 @@
+Sylius goal product plugin
+==========================
